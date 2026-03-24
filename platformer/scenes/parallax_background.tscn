@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3 uid="uid://cxfa5rijcj7m8"]
+
+[ext_resource type="Texture2D" uid="uid://cl8si3kkp87ic" path="res://ASSETS/BACKGROUND/1.png" id="1_ha64a"]
+[ext_resource type="Texture2D" uid="uid://brj0v5fq2bcnw" path="res://ASSETS/BACKGROUND/2.png" id="2_qwhr4"]
+[ext_resource type="Texture2D" uid="uid://diuai78s0b7bn" path="res://ASSETS/BACKGROUND/3.png" id="3_5gddw"]
+[ext_resource type="Texture2D" uid="uid://bp54fqpgnngu3" path="res://icon.svg" id="4_o6ceh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_u61rq"]
+radius = 94.8947
+
+[node name="ParallaxBackground" type="ParallaxBackground"]
+
+[node name="sky" type="ParallaxLayer" parent="."]
+
+[node name="sky" type="Sprite2D" parent="sky"]
+scale = Vector2(2.00617, 2.00617)
+texture = ExtResource("1_ha64a")
+centered = false
+
+[node name="mountain" type="ParallaxLayer" parent="."]
+motion_offset = Vector2(1, 1)
+
+[node name="mountains" type="Sprite2D" parent="mountain"]
+scale = Vector2(2.00617, 2.00617)
+texture = ExtResource("2_qwhr4")
+centered = false
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="."]
+motion_offset = Vector2(2, 2)
+
+[node name="grass" type="Sprite2D" parent="ParallaxLayer2"]
+scale = Vector2(2.00617, 2.00617)
+texture = ExtResource("3_5gddw")
+centered = false
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
+position = Vector2(483, 220)
+texture = ExtResource("4_o6ceh")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(545, 284)
+shape = SubResource("CircleShape2D_u61rq")

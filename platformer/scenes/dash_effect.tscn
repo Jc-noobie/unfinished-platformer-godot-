@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://b5vwd63by3s5c"]
+
+[ext_resource type="Texture2D" uid="uid://bp54fqpgnngu3" path="res://icon.svg" id="1_k1ulw"]
+[ext_resource type="Script" path="res://dash_effect.gd" id="1_k6kh4"]
+
+[node name="dash_effect" type="Sprite2D"]
+position = Vector2(332, 274)
+texture = ExtResource("1_k1ulw")
+script = ExtResource("1_k6kh4")

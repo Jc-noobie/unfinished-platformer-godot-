@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://qv4ws48n6034"]
+
+[ext_resource type="Script" path="res://abillites/dash.gd" id="1_lglad"]
+
+[node name="Dash" type="Node2D"]
+script = ExtResource("1_lglad")
+
+[node name="dash_duration" type="Timer" parent="."]
+one_shot = true
+
+[node name="dashagain" type="Timer" parent="."]

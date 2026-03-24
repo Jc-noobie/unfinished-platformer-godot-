@@ -1,0 +1,93 @@
+[gd_scene load_steps=13 format=3 uid="uid://hnuuufyndajg"]
+
+[ext_resource type="Texture2D" uid="uid://facaqdnnw3e3" path="res://ASSETS/enemies/Fire Worm/Sprites/Worm/Idle.png" id="1_8pxbd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f2qqp"]
+atlas = ExtResource("1_8pxbd")
+region = Rect2(0, 0, 90, 90)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mttg4"]
+atlas = ExtResource("1_8pxbd")
+region = Rect2(90, 0, 90, 90)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6q7mg"]
+atlas = ExtResource("1_8pxbd")
+region = Rect2(180, 0, 90, 90)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ix0w"]
+atlas = ExtResource("1_8pxbd")
+region = Rect2(270, 0, 90, 90)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gjyha"]
+atlas = ExtResource("1_8pxbd")
+region = Rect2(360, 0, 90, 90)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5lkle"]
+atlas = ExtResource("1_8pxbd")
+region = Rect2(450, 0, 90, 90)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yu6qn"]
+atlas = ExtResource("1_8pxbd")
+region = Rect2(540, 0, 90, 90)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qeu2l"]
+atlas = ExtResource("1_8pxbd")
+region = Rect2(630, 0, 90, 90)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vevmq"]
+atlas = ExtResource("1_8pxbd")
+region = Rect2(720, 0, 90, 90)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7grm7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f2qqp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mttg4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6q7mg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ix0w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gjyha")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5lkle")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yu6qn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qeu2l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vevmq")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xowea"]
+size = Vector2(68, 59)
+
+[node name="worm" type="CharacterBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = -1
+position = Vector2(-14, -64)
+scale = Vector2(4.71389, 4.71389)
+sprite_frames = SubResource("SpriteFrames_7grm7")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.646631
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(6, -31)
+shape = SubResource("RectangleShape2D_xowea")
